@@ -144,8 +144,8 @@ img {
 
 .home-hero h1 {
   margin-block: .4rem .7rem;
-  font: 400 clamp(2.8rem, 7.6vw, 5.9rem)/1 "Iowan Old Style", Georgia, serif;
-  letter-spacing: -.065em;
+  font: 400 2.25rem/1.08 "Iowan Old Style", Georgia, serif;
+  letter-spacing: -.045em;
 }
 
 .home-hero h1 span {
@@ -214,7 +214,7 @@ img {
 
 .featured-papers a { font-weight: 650; }
 
-.featured-papers .meta, .work-item p:last-child {
+.featured-papers .meta, .work-item p:not(.meta) {
   font-size: .87rem;
   color: var(--muted);
   margin-top: .25rem;
@@ -298,10 +298,130 @@ img {
   margin-top: .35rem;
 }
 
+.photo-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(1.8rem, 5.5vw, 3.9rem);
+}
+
+.photo-intro h1, .photo-section h2 {
+  font-family: "Iowan Old Style", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+
+.photo-intro h1 { font-size: clamp(2.5rem, 5.8vw, 4rem); }
+
+.photo-intro p {
+  color: var(--muted);
+  max-width: 34ch;
+  margin-block: .7rem 1.15rem;
+}
+
+.photo-intro .primary-link { font-size: .875rem; font-weight: 700; }
+
+.photo-tile {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.photo-tile img {
+  width: 100%;
+  background: var(--panel);
+  border-radius: 5px;
+}
+
+.photo-caption {
+  display: block;
+  padding-top: .45rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+.photo-tile:hover .photo-caption {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.photo-section {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(1.15rem, 3vw, 2rem);
+  scroll-margin-top: 1rem;
+}
+
+.photo-section + .photo-section { margin-top: clamp(1.7rem, 5vw, 3.75rem); }
+.photo-section h2 { font-size: clamp(1.7rem, 3.75vw, 2.45rem); margin-bottom: .9rem; }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.95rem, 2.5vw, 1.75rem);
+  list-style: none;
+  padding: 0;
+}
+
+.photo-grid img { aspect-ratio: 3 / 2; object-fit: cover; }
+.photo-journal .photo-grid img { aspect-ratio: 1; object-fit: contain; }
+
+.photo-viewer {
+  width: min(680px, calc(100% - 1.5rem));
+  max-width: none;
+  max-height: calc(100dvh - 1.5rem);
+  padding: .85rem clamp(.75rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+.photo-viewer::backdrop { background: rgb(15 18 16 / 80%); }
+.photos-page:has(.photo-viewer[open]) { overflow: hidden; }
+.photo-viewer figure { margin: 0; }
+.viewer-close { display: flex; justify-content: flex-end; margin-bottom: .45rem; }
+
+.viewer-image {
+  max-height: 65dvh;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.viewer-caption { margin-block: .55rem .7rem; text-align: center; }
+
+.viewer-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  padding-top: .65rem;
+  border-top: 1px solid var(--line);
+}
+
+.viewer-position { color: var(--muted); font-size: .8rem; }
+
+.photo-viewer button {
+  padding: .45rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--canvas);
+  color: var(--accent);
+  font: 650 .86rem/1.3 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.photo-viewer button:hover { background: var(--panel); }
+.photo-viewer button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 @media (max-width: 600px) {
   .home-hero, .home-columns, .academic-layout { grid-template-columns: minmax(0, 1fr); }
   .home-hero { gap: 1.15rem; }
   .hero-portrait { grid-row: 1; width: 120px; }
+  .photo-hero { grid-template-columns: minmax(0, 1fr); }
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .profile {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
@@ -317,5 +437,4 @@ img {
 
 @media (max-width: 380px) {
   .site-header nav { column-gap: .85rem; }
-  .home-hero h1 { font-size: 2.6rem; }
 }

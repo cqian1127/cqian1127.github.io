@@ -1,111 +1,144 @@
-
-
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Cheng Qian</title>
-	<script type="text/javascript" src="js/jquery.js"></script>
-	<script type="text/javascript" src="js/lrtk.js"></script>
-
-	<style>
-		html{overflow:-moz-scrollbars-vertical ; overflow:scroll; overflow-x:hidden; overflow-y:hidden;} /*图片太高时出现了右侧滚动条  滚动条会让ul宽度变化的效果看起来有点震动！ 所以这里去掉*/
-		*{padding:0 ; margin:0 ;}
-		ul{list-style:none;}
-		body{background:#CCCCCC;}
-		.container{width:80%; height:80%; margin-top:2%;}
-		.content{background:#ffffff; margin:0 auto; position:relative; width:220px; height:100px; border: 5px solid #ffffff;}
-		.content li{position:absolute; top:0; left:0; display:none;}
-		.content span{position:absolute; left:0%; top:0%;}
-		.content .left,.content .right{position:absolute; top:0; z-index:11;}
-		.content .left{cursor:url(images/cur-left.cur.ico), auto; left:0;}
-		.content .right{right:0; cursor:url(images/cur-right.cur.ico), auto;}
-		.bottom{height:0px; background:#ffffff; margin:0 auto; overflow:hidden; line-height:50px; padding: 0 15px;}
-	</style>
-
-	<link href="style.css" rel="stylesheet" type="text/css" media="screen" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A photography gallery and personal photo journal from Cheng Qian.">
+  <title>Photography | Cheng Qian</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="js/photo-gallery.js" defer></script>
 </head>
+<body class="photos-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="site-name" href="index.html">Cheng Qian</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#work">Work</a>
+      <a href="publications.html">Publications</a>
+      <a href="photos.html" aria-current="page">Photos</a>
+      <a href="mailto:alextoqc@gmail.com">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-<body>
-<div id="wrapper">
-	<div id="header-wrapper">
-		<div id="header">
-			<div id="logo">
-				<h1><a href="index.html">cheng qian </a></h1>
-		    </div>
-		</div>
-	</div>
-	<!-- end #header -->
-	<div id="menu">
-		<ul>
-			<li><a href="index.html">Home</a></li>
-			<li><a href="publications.html">Publications</a></li>
-			<li class="current_page_item"><a href="photos.html">Photos</a></li>
-		</ul>
-	</div>
-	<!-- end #menu -->
-	<div id="page">
-		<div id="page-bgtop">
-			<div id="page-bgbtm">
-			  	<div id="content">
-					<div class="container">
+  <main id="main" class="shell">
+    <div id="photo-gallery">
+      <section class="photo-hero" aria-labelledby="photo-title">
+        <div class="photo-intro">
+          <h1 id="photo-title">Photography</h1>
+          <p>Outside of work, I enjoy photography. I’m drawn to landscapes, natural light, and the small details I notice along the way.</p>
+          <a class="primary-link" href="#landscapes">Browse photos <span aria-hidden="true">↓</span></a>
+        </div>
+        <a class="photo-tile photo-feature" href="images/photos/5.jpg">
+          <img src="images/photos/5.jpg" width="600" height="400" fetchpriority="high" alt="A lake framed by wooded hills under a bright break in the clouds">
+          <span class="photo-caption">Clouds over the lake</span>
+        </a>
+      </section>
 
-							<!-- 代码 开始 -->
-							<ul class="content">
-						    	<span><img src="images/5-121204193956-50.gif" width="32" height="32" /></span>
-						        <div class="left"></div>
-						        <div class="right"></div>
-								<li style="background:url(images/photos/0.jpg); width:600px; height:500px;"></li>
-						    	<li style="background:url(images/photos/1.jpg); width:600px; height:399px;"></li>
-						        <li style="background:url(images/photos/2.jpg); width:600px; height:399px;"></li>
-						        <li style="background:url(images/photos/3.jpg); width:600px; height:399px;"></li>
-								<li style="background:url(images/photos/4.jpg); width:600px; height:399px;"></li>
-								<li style="background:url(images/photos/5.jpg); width:600px; height:399px;"></li>
-								<li style="background:url(images/photos/6.jpg); width:600px; height:399px;"></li>
-								<li style="background:url(images/photos/7.jpg); width:600px; height:399px;"></li>
-								<li style="background:url(images/photos/8.jpg); width:600px; height:580px;"></li>
-								<li style="background:url(images/photos/9.jpg); width:600px; height:580px;"></li>
-								<li style="background:url(images/photos/10.jpg); width:600px; height:580px;"></li>
-								<li style="background:url(images/photos/11.jpg); width:600px; height:580px;"></li>
-								<li style="background:url(images/photos/12.jpg); width:600px; height:580px;"></li>
-						    </ul>
-    						<div class="bottom">
-						    	<span id="xz">x</span>/<span id="imgdata">x</span>
-						    </div>
-					</div>
-					<div style="clear: both;">&nbsp;</div>
-				</div>
-				<div align="center"></div>
-				<div id="sidebar">
-					<ul>
-						<li>
-							<h2>Contact Address:</h2>
-							<p>
-								201 Broadway 5th Floor<br>
-								Cambridge, MA 02139<br>
-								<a href="alextoqc@gmail.com">alextoqc@gmail.com</a>
-							</p>
-						</li>
-						<li>
-							<h2>Links</h2>
-							<ul>
-								<li><a href="http://scholar.google.com"target="_blank">Google Scholar</a></li>
-								<li><a href="http://www.ece.virginia.edu/~nds5j/"target="_blank">Nikos D. Sidiropoulos</a></li>
-								<li><a href="http://www.leihuang-hit.net/"target="_blank">Lei Huang</a></li>
-								<li><a href="http://www.ee.cityu.edu.hk/~hcso/"target="_blank">Hing Cheung So</a></li>
-							</ul>
-						</li>
-				  	</ul>
-				</div>
-				<!-- end #sidebar -->
-				<div style="clear: both;">&nbsp;</div>
-		    </div>
-		</div>
-	</div>
-</div>
+      <section id="landscapes" class="photo-section" aria-labelledby="landscapes-heading">
+        <h2 id="landscapes-heading">Landscapes &amp; details</h2>
+        <ul class="photo-grid">
+          <li>
+            <a class="photo-tile" href="images/photos/4.JPG">
+              <img src="images/photos/4.JPG" width="600" height="400" loading="lazy" decoding="async" alt="A sunlit path beneath an arch of tree branches">
+              <span class="photo-caption">Under the canopy</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/6.JPG">
+              <img src="images/photos/6.JPG" width="600" height="400" loading="lazy" decoding="async" alt="A cream-colored rose against deep green leaves">
+              <span class="photo-caption">A single rose</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/2.jpg">
+              <img src="images/photos/2.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Rays of sunlight streaming between white clouds into a blue sky">
+              <span class="photo-caption">A break in the clouds</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/7.jpg">
+              <img src="images/photos/7.jpg" width="600" height="400" loading="lazy" decoding="async" alt="Low clouds above distant mountains beyond a wide lake">
+              <span class="photo-caption">The far shore</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/3.jpg">
+              <img src="images/photos/3.jpg" width="600" height="400" loading="lazy" decoding="async" alt="A stone railing receding along a path beside the water">
+              <span class="photo-caption">Along the stone railing</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/1.jpg">
+              <img src="images/photos/1.jpg" width="600" height="399" loading="lazy" decoding="async" alt="Slender meadow flowers in focus against soft green grass">
+              <span class="photo-caption">Meadow light</span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
-<div id="footer-wrapper">
-	<div id="footer">
-		<p>Copyright (c) 2014 Cheng Qian. All rights reserved.</p>
-	</div>
-</div>
-<!-- end #footer -->
+      <section class="photo-section photo-journal" aria-labelledby="journal-heading">
+        <h2 id="journal-heading">Photo journal</h2>
+        <ul class="photo-grid">
+          <li>
+            <a class="photo-tile" href="images/photos/8.jpg">
+              <img src="images/photos/8.jpg" width="600" height="600" loading="lazy" decoding="async" alt="Three portraits by the lake and on the trail in Shangri-La">
+              <span class="photo-caption">Shangri-La · Lakeside</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/9.jpg">
+              <img src="images/photos/9.jpg" width="600" height="600" loading="lazy" decoding="async" alt="A collage of portraits in a mountain valley and on a footbridge">
+              <span class="photo-caption">Shangri-La · On the trail</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/11.jpg">
+              <img src="images/photos/11.jpg" width="600" height="580" loading="lazy" decoding="async" alt="A collage of mountain landscapes, stone carvings, and details from Shangri-La">
+              <span class="photo-caption">Shangri-La · Mountains and details</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/0.jpg">
+              <img src="images/photos/0.jpg" width="600" height="501" loading="lazy" decoding="async" alt="An older photograph of a woman holding a child outdoors">
+              <span class="photo-caption">From the family album</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/10.jpg">
+              <img src="images/photos/10.jpg" width="600" height="580" loading="lazy" decoding="async" alt="A collage of outdoor portraits, including a graduate in a blue gown">
+              <span class="photo-caption">Graduation day</span>
+            </a>
+          </li>
+          <li>
+            <a class="photo-tile" href="images/photos/12.jpg">
+              <img src="images/photos/12.jpg" width="600" height="600" loading="lazy" decoding="async" alt="A collage of seafood and vegetables being prepared and served">
+              <span class="photo-caption">Around the table</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="photo-viewer" class="photo-viewer" aria-label="Photo viewer">
+    <form method="dialog" class="viewer-close">
+      <button type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+    </form>
+    <figure>
+      <img class="viewer-image" src="images/photos/5.jpg" alt="">
+      <figcaption class="viewer-caption" aria-live="polite"></figcaption>
+    </figure>
+    <nav class="viewer-controls" aria-label="Photo navigation">
+      <button type="button" id="previous-photo"><span aria-hidden="true">← </span>Previous</button>
+      <span class="viewer-position"></span>
+      <button type="button" id="next-photo">Next<span aria-hidden="true"> →</span></button>
+    </nav>
+  </dialog>
+
+  <footer class="site-footer shell">
+    <a href="mailto:alextoqc@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/cheng-qian-ph-d-17790a168">LinkedIn <span aria-hidden="true">↗</span></a>
+    <a href="https://scholar.google.com/citations?user=cBYOQmsAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 </html>

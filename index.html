@@ -25,7 +25,7 @@
         <p class="role">Director, AI Engineering · Pfizer</p>
         <h1 id="name">Cheng Qian<span>, Ph.D.</span></h1>
         <p class="home-lead">I build AI systems for clinical development.</p>
-        <p class="home-bio">I lead AI engineering at Pfizer, where I build agent platforms for study design, protocol review, and trial feasibility. Before Pfizer, I led applied AI at IQVIA, building systems for clinical workflows and enterprise forecasting. My research spans clinical trial retrieval, forecasting, and tensor methods.</p>
+        <p class="home-bio">I lead AI engineering at Pfizer, where I’m building a unified AI platform for clinical trial operations. A shared agent and reusable services support workflows from protocol planning to trial start-up and enrollment. Before Pfizer, I led applied AI at IQVIA. My research spans clinical trial retrieval, forecasting, and tensor methods.</p>
         <div class="actions">
           <a class="primary-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
           <a href="https://scholar.google.com/citations?user=cBYOQmsAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
@@ -38,14 +38,21 @@
       <section id="work" aria-labelledby="work-heading">
         <h2 id="work-heading">Selected work</h2>
         <article class="work-item">
-          <p class="meta">Pfizer · Clinical development</p>
-          <h3>Clinical AI platform</h3>
-          <p>Designed and built a shared agent platform for study design, similar-study search, protocol review, and trial feasibility.</p>
+          <p class="meta">Pfizer · Clinical operations</p>
+          <h3>Unified AI platform for clinical trial operations</h3>
+          <p>I designed and built the platform around a shared agent and common services. At its core is Study Memory, a standardized data model that organizes study data by type and records how it changes over the trial lifecycle.</p>
+          <p>Generic tools work with each data type and can be reused across workflows. That lets me deploy new use cases quickly by configuring existing tools and adding a tool when a new data type calls for one. A tool registry controls which tools each user can access.</p>
+          <p>The platform monitors trial start-up at the study, country, and site levels. It also uses Pfizer’s historical studies and the competitive trial landscape to model enrollment scenarios and evaluate ways to mitigate enrollment risks. Other uses include trial cost analysis, country, site, and investigator selection, and forecasting enrollment rates and site activation.</p>
         </article>
         <article class="work-item">
-          <p class="meta">IQVIA · Clinical operations</p>
-          <h3>Clinical protocol intelligence</h3>
-          <p>Built structure-aware retrieval for long protocols and led development of a tool for drafting informed consent forms.</p>
+          <p class="meta">IQVIA · Clinical research</p>
+          <h3>Clinical deep research agent</h3>
+          <p>Took a LangGraph-based deep research framework into production and adapted it for clinical research. The agent combines Model Context Protocol (MCP) data streams, custom biomedical knowledge graphs, and web-grounded retrieval to support target discovery and indication prioritization.</p>
+        </article>
+        <article class="work-item">
+          <p class="meta">IQVIA · Medical writing</p>
+          <h3>Clinical document generation agent</h3>
+          <p>Led development of an agent that drafts informed consent forms for clinical trials, with compliance guardrails and human review built into the workflow.</p>
         </article>
       </section>
 

@@ -1,96 +1,79 @@
-
+<!doctype html>
+<html lang="en">
 <head>
-<title>Cheng Qian</title>
-<link href="style.css" rel="stylesheet" type="text/css" media="screen" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cheng Qian, Ph.D., Director of AI Engineering at Pfizer. Selected work and publications in clinical AI, forecasting, and tensor methods.">
+  <title>Cheng Qian, Ph.D.</title>
+  <link rel="stylesheet" href="site.css">
 </head>
-<body>
-<div id="wrapper">
-	<div id="header-wrapper">
-		<div id="header">
-			<div id="logo">
-				<h1><a href="#">cheng qian </a></h1>
-				<!--<p>IQVIA Inc.</p>-->
-		  </div>
-		</div>
-	</div>
-	<!-- end #header -->
-	<div id="menu">
-		<ul>
-			<li class="current_page_item"><a href="index.html">Home</a></li>
-			<li><a href="publications.html">Publications</a></li>
-			<li><a href="photos.html">Photos</a></li>
-			<li><a href="#"></a></li>
-			<li><a href="#"></a></li>
-			<li><a href="#"></a></li>
-		</ul>
-	</div>
-	<!-- end #menu -->
-	<div id="page">
-		<div id="page-bgtop">
-			<div id="page-bgbtm">
-				<div id="content">
-				  <div class="post">
-					  <h2 class="title"><a href="index.html">Welcome to my homepage! </a></h2>
-						<p class="title">&nbsp;</p>
-						<div class="entry">
-							<!--<p><img src="images/qc.png" width="224" height="224" alt="" class="alignleft border" />-->
-							<p><img src="images/qc.png" width="200" height="264" alt="" class="alignleft border" />
-								I am a senior machine learning scientist at IQVIA ACOE.
-								My research interests include machine learning, matrix/tensor factorization, optimization
-								and with a recent focus on AI/ML for healthcare.</p>
-							<p>
-								Before joining IQVIA, I was working with Prof.
-								<a href="http://www.ece.virginia.edu/~nds5j"target="_blank">Nikos Sidiropoulos</a>
-								for about five years. I first joined Prof. Sidiropoulos' group in Oct.
-								2014 as a visiting Ph.D. student at Dept. of ECE, University of Minnesota Twin Cities,
-								and later on became a postdoc in 2017 (in Aug 2017, relocated to University of Virginia until Aug.2019).
-							</p>
-					        <p>I received the B.E. degree in communication engineering from Hangzhou Dianzi University,
-								Hangzhou, China, in 2011,
-								and M. E. and Ph.D. degrees in information and communication engineering from Harbin
-								Institute of Technology, Harbin, China, in 2013 and 2017, respectively.
-								</p>
-						</div>
+<body class="home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="site-name" href="index.html" aria-current="page">Cheng Qian</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="publications.html">Publications</a>
+      <a href="photos.html">Photos</a>
+      <a href="mailto:alextoqc@gmail.com">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-					</div>
-					<div style="clear: both;">&nbsp;</div>
-				</div>
-				<!-- end #content -->
-				
-				<div id="sidebar">
-					<ul>
-						<li>
-							<h2>Contact Information:</h2>
-							<p>
-								201 Broadway 5th Floor<br>
-								Cambridge, MA 02139<br>
-								<a href="alextoqc@gmail.com">alextoqc@gmail.com</a>
-							</p>
-						</li>
-						<li>
-							<h2>Links</h2>
-							<ul>
-								<li><a href="http://scholar.google.com"target="_blank">Google Scholar</a></li>
-								<li><a href="http://www.ece.virginia.edu/~nds5j"target="_blank">Nikos D. Sidiropoulos</a></li>
-<!--								<li><a href="http://www.leihuang-hit.net/"target="_blank">Lei Huang</a></li>-->
-<!--								<li><a href="http://www.ee.cityu.edu.hk/~hcso/"target="_blank">Hing Cheung So</a></li>-->
-							</ul>
-						</li>
-					  <li></li>
-				  </ul>
-				</div>
-				<!-- end #sidebar -->
-				<div style="clear: both;">&nbsp;</div>
-			</div>
-		</div>
-	</div>
-	<!-- end #page -->
-</div>
-<div id="footer-wrapper">
-	<div id="footer">
-		<p>Copyright (c) 2014 Cheng Qian. All rights reserved.</p>
-	</div>
-</div>
-<!-- end #footer -->
+  <main id="main" class="shell">
+    <section class="home-hero" aria-labelledby="name">
+      <div>
+        <p class="role">Director, AI Engineering · Pfizer</p>
+        <h1 id="name">Cheng Qian<span>, Ph.D.</span></h1>
+        <p class="home-lead">I build AI systems for clinical development.</p>
+        <p class="home-bio">I lead AI engineering at Pfizer, where I build agent platforms for study design, protocol review, and trial feasibility. Before Pfizer, I led applied AI at IQVIA, building systems for clinical workflows and enterprise forecasting. My research spans clinical trial retrieval, forecasting, and tensor methods.</p>
+        <div class="actions">
+          <a class="primary-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a href="https://scholar.google.com/citations?user=cBYOQmsAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <img class="hero-portrait" src="profile_photo.png" width="800" height="800" alt="Portrait of Cheng Qian" fetchpriority="high">
+    </section>
+
+    <div class="home-columns">
+      <section id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">Selected work</h2>
+        <article class="work-item">
+          <p class="meta">Pfizer · Clinical development</p>
+          <h3>Clinical AI platform</h3>
+          <p>Designed and built a shared agent platform for study design, similar-study search, protocol review, and trial feasibility.</p>
+        </article>
+        <article class="work-item">
+          <p class="meta">IQVIA · Clinical operations</p>
+          <h3>Clinical protocol intelligence</h3>
+          <p>Built structure-aware retrieval for long protocols and led development of a tool for drafting informed consent forms.</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="selected-publications">
+        <h2 id="selected-publications">Selected publications</h2>
+        <ul class="paper-list featured-papers">
+          <li>
+            <a href="https://doi.org/10.1145/3626772.3661366">Clinical Trial Retrieval via Multi-grained Similarity Learning</a>
+            <p class="meta">ACM SIGIR · 2024</p>
+          </li>
+          <li>
+            <a href="https://arxiv.org/abs/2310.15275">Triple Simplex Matrix Completion for Expense Forecasting</a>
+            <p class="meta">arXiv preprint · 2023</p>
+          </li>
+          <li>
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/cf62ec4cd78c8d25d5321708f000d908-Abstract-Conference.html">ATD: Augmenting CP Tensor Decomposition by Self Supervision</a>
+            <p class="meta">NeurIPS · 2022</p>
+          </li>
+        </ul>
+        <a class="all-papers-link" href="publications.html">All publications <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer shell">
+    <a href="mailto:alextoqc@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/cheng-qian-ph-d-17790a168">LinkedIn <span aria-hidden="true">↗</span></a>
+    <a href="https://scholar.google.com/citations?user=cBYOQmsAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 </html>
